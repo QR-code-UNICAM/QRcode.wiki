@@ -1,0 +1,1 @@
+Our QR code generation platform is a tool that allows users to easily generate QR codes for various purposes. Whether you need QR codes for websites, contact information, or any other data, our platform offers a simple and efficient solution.
